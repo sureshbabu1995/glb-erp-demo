@@ -1,0 +1,4 @@
+{
+  "name": "Globus Stores", "short_name": "Stores", "start_url": "./#stores-app", "scope": "./", "display": "standalone", "background_color": "#0c1122", "theme_color": "#0c1122",
+  "icons": [{ "src": "./stores.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
